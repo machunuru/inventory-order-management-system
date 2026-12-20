@@ -1,5 +1,7 @@
 # Stockroom — Inventory & Order Management System
 
+> **Complete project download:** the tested 40-file project is available as [inventory-order-management-system.zip](inventory-order-management-system.zip). The expanded GitHub source tree is being published in stages. For a complete runnable copy now, download and extract the archive, then follow the Local development steps from the extracted project directory.
+
 A full-stack MERN portfolio project for warehouse teams to manage suppliers, products, customers, stock movements, and customer orders in one responsive workspace.
 
 ## Preview
@@ -63,7 +65,7 @@ Dashboard with fictional sample data:
 Node.js 20+ and npm; a MongoDB replica set (a local single-node replica set or a managed MongoDB deployment). A replica set is required because order creation and cancellation update multiple documents atomically. The supplied local Docker Compose database is for development only: it is bound to localhost and does not configure production authentication.
 
 ```bash
-git clone https://github.com/machunuru/inventory-order-management-system.git
+# Download and extract inventory-order-management-system.zip from this repository first.
 cd inventory-order-management-system
 npm ci
 docker compose up -d --wait
